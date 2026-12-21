@@ -4,3 +4,5 @@ Thumbs.db
 __pycache__/
 migration/
 venv/
+# Base local de desarrollo (se crea con migrate)
+db.sqlite3
